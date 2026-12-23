@@ -16,8 +16,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/rithwik-portfolio/rv.svg">
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('loading');setTimeout(()=>document.documentElement.classList.remove('loading'),2800)</script>
-  <script type="module" crossorigin src="/rithwik-portfolio/assets/index-CrOg6XfE.js"></script>
-  <link rel="stylesheet" crossorigin href="/rithwik-portfolio/assets/index-DAXmnSph.css">
+  <script type="module" crossorigin src="/rithwik-portfolio/assets/index-B6C0VLNg.js"></script>
+  <link rel="stylesheet" crossorigin href="/rithwik-portfolio/assets/index-CApZVOUA.css">
 </head>
 <body>
   <a class="skip" href="#about" tabindex="0">Skip to about</a>
@@ -67,10 +67,10 @@
       <dl class="loc-list loc-about">
         <div data-reveal><dt>Experience</dt>
             <dd>Class placement coordinator · Research and hackathon team lead</dd></div><div data-reveal><dt>Hackathons</dt>
-            <dd>Smart India Hackathon (2025 &amp; 2026) · GHCI (2026) · Atlassian Hackathon · RACI Hackathon</dd></div>
+            <dd>Night Shift 2026 (NightOps) · AWS Winter Hacks 2026 (WarmRoute) · BUILD2036 by Hack2Skill (ReFix) · Smart India Hackathon (2025 &amp; 2026) · GHCI (2026) · Atlassian Hackathon · RACI Hackathon</dd></div>
       </dl>
     </div>
-  </section><section id="aum-sync" class="location project" data-stop="2">
+  </section><section id="aum-sync" class="location project collection" data-stop="2">
     <svg class="loc-diagram" aria-hidden="true" viewBox="-200 -200 400 400" fill="none" stroke="currentColor">
     <defs><path id="diagram-2" d="M-84 -30 V-64 H-58 V-24 H-32 V-95 H-6 V-47 H20 V-76 H46 V-112 H72 V-30"/></defs>
     <circle r="186" stroke-dasharray="1 7" opacity=".55"/>
@@ -78,17 +78,58 @@
   </svg>
     <div class="location-copy">
       <div class="loc-kicker" data-reveal>
-    <span>Project 01 / 03</span><span>Personal project</span>
+    <span>Projects 01 / 03</span><span>Independent work</span>
   </div>
-      <h2 data-reveal>AUM SYNC</h2>
-      <p class="loc-lead" data-reveal>I built AUM SYNC so I could stop recalculating my marks after every assessment. It downloads scores from the university portal, converts them to the grading scale and shows both sets of marks side by side.</p>
+      <h2 data-reveal>Software projects<span aria-hidden="true">.</span></h2>
+      <ol class="loc-list portfolio-entries">
+    <li data-reveal>
+      <details data-entry="commitcheck">
+        <summary>
+          <span class="entry-name">CommitCheck</span>
+          <span class="loc-meta">In development</span>
+          <span class="entry-summary">I’m building a tool to flag gaps between a commit message and the code it describes. The backend can already queue jobs and store their results.</span>
+        </summary>
+        <div class="entry-body">
+          <p class="entry-focus">AI-powered commit intelligence · Software engineering</p>
+          <dl><div><dt>Implemented</dt><dd>I set up the repository and backend architecture, including persistent storage and asynchronous job processing. I also collected four candidate datasets.</dd></div><div><dt>How the check would work</dt><dd>The system would compare the developer’s stated intent with the lines added or removed. For example, if a message says “Update documentation” but the commit also changes login logic, the reviewer would see which edits the message left out.</dd></div><div><dt>Data preparation plan</dt><dd>I outlined how to clean and deduplicate examples, filter out unsuitable records, standardize their format and split the data before formatting examples for instruction tuning.</dd></div><div><dt>Under consideration</dt><dd>I’m exploring local inference and fine-tuning, including Qwen, and a possible connection to autonomous maintenance agents. I haven’t selected a final model.</dd></div><div><dt>Next milestone</dt><dd>Audit the datasets, preprocess the examples and choose a training strategy.</dd></div><div><dt>Technology stack</dt><dd>Python, FastAPI, PostgreSQL, Redis, Celery, Next.js and Docker.</dd></div></dl>
+        </div>
+      </details>
+      
+    </li>
+    <li data-reveal>
+      <details data-entry="aum-sync">
+        <summary>
+          <span class="entry-name">AUM SYNC</span>
+          <span class="loc-meta">Built for personal use</span>
+          <span class="entry-summary">AUM SYNC downloads my marks from the university portal and converts them to the grading scale. I can check both scores side by side after each assessment.</span>
+        </summary>
+        <div class="entry-body">
+          <p class="entry-focus">Academic automation</p>
+          <dl><div><dt>Why I built it</dt><dd>Each assessment can have a different maximum score. I wanted to check what each mark meant on the grading scale without repeating the arithmetic every time results came out.</dd></div><div><dt>How I use it</dt><dd>The app retrieves my marks and keeps the original score visible alongside the converted value. That lets me trace a conversion back to the mark the university recorded.</dd></div><div><dt>Example conversion</dt><dd>If an assessment worth 50 marks carries 20 points toward a grade, a score of 40 out of 50 converts to 16 out of 20. This example uses illustrative marks.</dd></div></dl>
+        </div>
+      </details>
+      
+    </li>
+    <li data-reveal>
+      <details data-entry="depthwizard">
+        <summary>
+          <span class="entry-name">DepthWizard</span>
+          <span class="loc-meta">Exploratory</span>
+          <span class="entry-summary">I’m exploring how to estimate which parts of a photograph are closer to the camera using a single image. The goal is a map of relative depth.</span>
+        </summary>
+        <div class="entry-body">
+          <p class="entry-focus">Computer vision</p>
+          <dl><div><dt>Computer vision question</dt><dd>When one object blocks part of another, the overlap gives a clue about which is closer. I’m interested in how these clues combine with perspective and apparent size across a scene.</dd></div><div><dt>What the output would show</dt><dd>A depth map would assign a relative depth to each pixel. In a street photograph, it could separate a nearby parked car from buildings farther down the road.</dd></div><div><dt>Open challenge</dt><dd>A small nearby object can look the same size as a large distant one. Estimating their order is a different task from measuring their distances in metres.</dd></div></dl>
+        </div>
+      </details>
+      
+    </li></ol>
       <div class="loc-actions" data-reveal>
-        
-        <a class="loc-link" href="#depthwizard">Next project<svg aria-hidden="true" class="loc-arrow down" width="18" height="18" viewBox="0 0 18 18">
+        <a class="loc-link" href="#hackathons">Explore Hackathons<svg aria-hidden="true" class="loc-arrow down" width="18" height="18" viewBox="0 0 18 18">
   <path d="M2 9h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
       </div>
     </div>
-  </section><section id="depthwizard" class="location project" data-stop="3">
+  </section><section id="hackathons" class="location project collection" data-stop="3">
     <svg class="loc-diagram" aria-hidden="true" viewBox="-200 -200 400 400" fill="none" stroke="currentColor">
     <defs><path id="diagram-3" d="M-148 24 Q-115 14 -83 -22 T-22 -12 Q-10 -17 20 -70 T90 -45 Q124 16 148 19"/></defs>
     <circle r="186" stroke-dasharray="1 7" opacity=".55"/>
@@ -96,17 +137,46 @@
   </svg>
     <div class="location-copy">
       <div class="loc-kicker" data-reveal>
-    <span>Project 02 / 03</span><span>Computer vision</span>
+    <span>Projects 02 / 03</span><span>Team projects</span>
   </div>
-      <h2 data-reveal>DepthWizard</h2>
-      <p class="loc-lead" data-reveal>How much depth can you recover from one image? With DepthWizard, I’m exploring how to infer the shape of a scene from its nearest object to its most distant background.</p>
+      <h2 data-reveal>Hackathons<span aria-hidden="true">.</span></h2>
+      <ol class="loc-list portfolio-entries">
+    <li data-reveal>
+      <details data-entry="nightops">
+        <summary>
+          <span class="entry-name">NightOps</span>
+          <span class="loc-meta">In development</span>
+          <span class="entry-summary">A proposed maintenance workflow where software agents investigate issues, suggest repairs and verify changes independently.</span>
+        </summary>
+        <div class="entry-body">
+          <p class="entry-focus">Autonomous software maintenance · Night Shift 2026 · WeMakeDevs, Sonar and Future AGI</p>
+          <dl><div><dt>Architecture defined</dt><dd>The Planner and Worker agents have separate responsibilities. The implementation plan specifies real model inference, handoffs between agents and reports backed by execution evidence.</dd></div><div><dt>Reliability requirements</dt><dd>The design calls for persistent checkpoints, recovery after a restart and safeguards against duplicate execution. Six hours of unattended operation is a target.</dd></div><div><dt>Phase 1 milestone</dt><dd>Demonstrate a successful handoff between real agents and retain an execution record that survives a restart.</dd></div><div><dt>Planned stack</dt><dd>TypeScript, Node.js, Omega, Tirion and large language models. SonarQube is planned for independent code quality checks.</dd></div></dl>
+        </div>
+      </details>
+      <a class="loc-link" href="https://github.com/rit894/Night_Shift">GitHub repository<svg aria-hidden="true" class="loc-arrow out" width="18" height="18" viewBox="0 0 18 18">
+  <path d="M2 9h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    </li>
+    <li data-reveal>
+      <details data-entry="warmroute">
+        <summary>
+          <span class="entry-name">WarmRoute</span>
+          <span class="loc-meta">Participation certificate received</span>
+          <span class="entry-summary">Winter relief logistics for coordinating donations, volunteers and shelter supplies as demand changes.</span>
+        </summary>
+        <div class="entry-body">
+          <p class="entry-focus">Intelligent winter relief coordination · AWS Winter Hacks 2026 · WeMakeDevs and AWS Builder Center</p>
+          <dl><div><dt>Event status</dt><dd>I received the official participation certificate. Final selection remains unconfirmed.</dd></div><div><dt>My contribution</dt><dd>I worked on backend architecture, cloud infrastructure planning, database operations, security and testing. I reviewed GitHub branches and helped resolve integration issues.</dd></div><div><dt>Implemented and tested</dt><dd>The team built inventory management and protection against concurrent claims. The backend uses transactions, version checks and idempotent operations to prevent conflicting or repeated updates. We tested backend behavior and allocation logic.</dd></div><div><dt>Workflow design</dt><dd>For the Blanket Run challenge, we defined roles for coordinators, volunteers and shelter managers. The allocation and redistribution design accounts for changes in demand, partial deliveries, delivery verification and inventory reconciliation.</dd></div><div><dt>Technology and plans</dt><dd>The stack includes TypeScript, Python, React and REST APIs. The AWS infrastructure plan covers DynamoDB, Lambda and API Gateway. An immersive 3D interface is planned.</dd></div></dl>
+        </div>
+      </details>
+      <a class="loc-link" href="https://github.com/rit894/WinterHacks_AWS_2026_Hacakthon">GitHub repository<svg aria-hidden="true" class="loc-arrow out" width="18" height="18" viewBox="0 0 18 18">
+  <path d="M2 9h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    </li></ol>
       <div class="loc-actions" data-reveal>
-        
-        <a class="loc-link" href="#refix">Next project<svg aria-hidden="true" class="loc-arrow down" width="18" height="18" viewBox="0 0 18 18">
+        <a class="loc-link" href="#refix">Explore Proposals<svg aria-hidden="true" class="loc-arrow down" width="18" height="18" viewBox="0 0 18 18">
   <path d="M2 9h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
       </div>
     </div>
-  </section><section id="refix" class="location project" data-stop="4">
+  </section><section id="refix" class="location project collection" data-stop="4">
     <svg class="loc-diagram" aria-hidden="true" viewBox="-200 -200 400 400" fill="none" stroke="currentColor">
     <defs><path id="diagram-4" d="M-95 -45 V-95 H-45 M45 -95 H95 V-45 M95 45 V95 H45 M-45 95 H-95 V45"/></defs>
     <circle r="186" stroke-dasharray="1 7" opacity=".55"/>
@@ -114,17 +184,58 @@
   </svg>
     <div class="location-copy">
       <div class="loc-kicker" data-reveal>
-    <span>Project 03 / 03</span><span>Developer tools</span>
+    <span>Projects 03 / 03</span><span>Hackathon projects</span>
   </div>
-      <h2 data-reveal>ReFix</h2>
-      <p class="loc-lead" data-reveal>I’m exploring which repetitive steps in diagnosing and repairing software can be automated, so developers can spend more time on the decisions that need their judgment.</p>
+      <h2 data-reveal>Proposals<span aria-hidden="true">.</span></h2>
+      <ol class="loc-list portfolio-entries">
+    <li data-reveal>
+      <details data-entry="refix">
+        <summary>
+          <span class="entry-name">ReFix</span>
+          <span class="loc-meta">Proposal submitted</span>
+          <span class="entry-summary">A civic monitoring proposal to flag recurring potholes by matching citizen reports to earlier repairs.</span>
+        </summary>
+        <div class="entry-body">
+          <p class="entry-focus">Civic repair intelligence · BUILD2036 by Hack2Skill</p>
+          <dl><div><dt>Submission status</dt><dd>The proposal was under evaluation at the last check. Results are pending.</dd></div><div><dt>Proposed workflow</dt><dd>Use geolocation to associate a new complaint with prior road defects, photographs, repair records and work orders. A human reviewer would verify a possible recurrence before it is treated as a repeat defect.</dd></div><div><dt>Contractor accountability</dt><dd>The proposed decision support view would show the responsible contractor and applicable defect liability period alongside the repair history.</dd></div></dl>
+        </div>
+      </details>
+      
+    </li>
+    <li data-reveal>
+      <details data-entry="wattwise">
+        <summary>
+          <span class="entry-name">WattWise</span>
+          <span class="loc-meta">Priority proposal</span>
+          <span class="entry-summary">A plan to flag unusual electricity use in institutions and businesses and estimate potentially avoidable costs.</span>
+        </summary>
+        <div class="entry-body">
+          <p class="entry-focus">Intelligent energy optimization · Sustainable Business · SDG 8 and SDG 12</p>
+          <dl><div><dt>Completed</dt><dd>I documented the problem and feasibility assessment and designed a time-series forecasting and anomaly detection pipeline.</dd></div><div><dt>Proposed evaluation</dt><dd>The system would use unusual consumption patterns to recommend operational changes. I plan to replay historical data and compare predictions with baselines using quantitative measures.</dd></div><div><dt>Next milestone</dt><dd>Inspect Building Data Genome 2 as a candidate dataset, validate feasibility and build a prototype.</dd></div><div><dt>Proposed stack</dt><dd>Python, scikit-learn, XGBoost, FastAPI and Next.js.</dd></div></dl>
+        </div>
+      </details>
+      
+    </li>
+    <li data-reveal>
+      <details data-entry="platewise">
+        <summary>
+          <span class="entry-name">PlateWise</span>
+          <span class="loc-meta">Shortlisted alternative proposal</span>
+          <span class="entry-summary">A meal planning proposal for institutional kitchens that balances food waste, preparation costs and shortages.</span>
+        </summary>
+        <div class="entry-body">
+          <p class="entry-focus">Intelligent food waste prevention · Sustainable Business</p>
+          <dl><div><dt>Completed</dt><dd>I documented the overproduction problem in university dining halls and identified potential dining datasets.</dd></div><div><dt>Proposed method</dt><dd>Forecast meal demand, then use constrained optimization to adjust preparation quantities and schedule batches. Compare the recommendations with conventional kitchen planning.</dd></div><div><dt>Next milestone</dt><dd>Await final problem selection and validate the candidate datasets.</dd></div><div><dt>Proposed stack</dt><dd>Python, machine learning, Google OR-Tools, FastAPI and Next.js.</dd></div></dl>
+        </div>
+      </details>
+      
+    </li></ol>
       <div class="loc-actions" data-reveal>
-        
         <a class="loc-link" href="#research">Explore research<svg aria-hidden="true" class="loc-arrow down" width="18" height="18" viewBox="0 0 18 18">
   <path d="M2 9h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
       </div>
     </div>
-  </section><section id="research" class="location " data-stop="5">
+  </section><section id="research" class="location collection" data-stop="5">
     <svg class="loc-diagram" aria-hidden="true" viewBox="-200 -200 400 400" fill="none" stroke="currentColor">
     <defs><path id="diagram-5" d="M-155 0 C-85 0 -60 -140 0 0 S85 0 155 0"/></defs>
     <circle r="186" stroke-dasharray="1 7" opacity=".55"/>
@@ -132,24 +243,52 @@
   </svg>
     <div class="location-copy">
       <div class="loc-kicker" data-reveal>
-    <span>In progress</span>
+    <span>Academic research</span><span>In progress</span>
   </div>
       <h2 data-reveal>Research<span aria-hidden="true">.</span></h2>
-      <ol class="loc-list loc-papers">
-        <li data-reveal>
-          <h3>Deep learning for electric vehicles</h3>
-          <p class="loc-meta">Paper in preparation · Dr. Radhika</p>
-          
-        </li><li data-reveal>
-          <h3>Detecting deepfake voices</h3>
-          <p class="loc-meta">Paper in preparation · Dr. Harini</p>
-          <p>I’m studying how to distinguish synthetic voices from genuine speech.</p>
-        </li><li data-reveal>
-          <h3>Quantum computing</h3>
-          <p class="loc-meta">Early stage · Dr. Rithwik</p>
-          <p>We’re narrowing down the research question for my third paper.</p>
-        </li>
-      </ol>
+      <ol class="loc-list portfolio-entries">
+    <li data-reveal>
+      <details data-entry="ev-detours">
+        <summary>
+          <span class="entry-name">EV detour feasibility</span>
+          <span class="loc-meta">Refining methodology and hypotheses</span>
+          <span class="entry-summary">Can an electric vehicle finish a detour after a road closure with the battery energy it has left?</span>
+        </summary>
+        <div class="entry-body">
+          <p class="entry-focus">Dr. Radhika N · Amrita Vishwa Vidyapeetham</p>
+          <dl><div><dt>Working title</dt><dd>Disruption-Aware Uncertainty-Calibrated Deep Learning for Electric Vehicle Detour Feasibility Assessment</dd></div><div><dt>Research so far</dt><dd>I narrowed the focus from charging demand and range forecasting to detours after disruptions. I reviewed 14 studies and identified limitations of fixed safety margins. My consolidated proposal documents the hypotheses, scope, experimental design, baselines and evaluation criteria.</dd></div><div><dt>Proposed method</dt><dd>Estimate energy consumption and its uncertainty from route conditions. Compare usable battery energy against a route-specific margin, including when conditions differ from the training data.</dd></div><div><dt>Objective</dt><dd>Reject fewer feasible detours while controlling the risk of approving a route the vehicle cannot complete.</dd></div><div><dt>Next milestone</dt><dd>Formalize the mathematical problem, prepare the datasets and implement the experiments.</dd></div></dl>
+        </div>
+      </details>
+      
+    </li>
+    <li data-reveal>
+      <details data-entry="video-deepfakes">
+        <summary>
+          <span class="entry-name">Live video call deepfake detection</span>
+          <span class="loc-meta">Formulating the research problem</span>
+          <span class="entry-summary">Can timing information at the receiving device help distinguish manipulation from genuine audio and video delays?</span>
+        </summary>
+        <div class="entry-body">
+          <p class="entry-focus">Dr. Harini · Multimodal AI and cybersecurity</p>
+          <dl><div><dt>Research question</dt><dd>At comparable deepfake detection rates, would receiver-side timing information reduce false alarms compared with using audiovisual inconsistencies alone?</dd></div><div><dt>Proposed approach</dt><dd>Study speech, visual cues and their timing together using multimodal deep learning. The intended setting is real-time inference during a video call.</dd></div><div><dt>Next milestone</dt><dd>Define the mathematical formulation, experimental design and dataset requirements.</dd></div></dl>
+        </div>
+      </details>
+      
+    </li>
+    <li data-reveal>
+      <details data-entry="quantum">
+        <summary>
+          <span class="entry-name">Quantum computing</span>
+          <span class="loc-meta">Early stage</span>
+          <span class="entry-summary">I’m working with Dr. Rithwik to narrow down the research question.</span>
+        </summary>
+        <div class="entry-body">
+          <p class="entry-focus">Dr. Rithwik</p>
+          <dl><div><dt>Current focus</dt><dd>Topic selection is still in progress.</dd></div></dl>
+        </div>
+      </details>
+      
+    </li></ol>
     </div>
   </section><section id="skills" class="location " data-stop="6">
     <svg class="loc-diagram" aria-hidden="true" viewBox="-200 -200 400 400" fill="none" stroke="currentColor">
