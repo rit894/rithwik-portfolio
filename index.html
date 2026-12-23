@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" data-mode="static">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a0e">
+  <title>{{name}} — {{role}}</title>
+  <meta name="description" content="{{bio}}">
+  <meta property="og:title" content="{{name}} — {{role}}">
+  <meta property="og:description" content="{{bio}}">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="{{site}}/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rithwik VN and the robotic pilot from his portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/rv.svg">
+  <link rel="stylesheet" href="/src/style.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('loading');setTimeout(()=>document.documentElement.classList.remove('loading'),2800)</script>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#about" tabindex="0">Skip to about</a>
+  <div id="loader" aria-hidden="true"><img src="/rv.svg" alt="" width="68" height="40"><div><i></i></div><span>00%</span></div>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="viewfinder" aria-hidden="true">
+    <div class="crosses"></div>
+    <div class="readout"><small></small><b></b><i></i></div>
+  </div>
+  <header>
+    <a class="brand" href="#intro" aria-label="{{name}} home"><img width="58" height="32" src="/rv.svg" alt=""></a>
+    <nav id="nav" aria-label="Portfolio">
+      <a href="#about">About</a><a href="#aum-sync">Projects</a><a href="#research">Research</a><a href="#skills">Skills</a>
+    </nav>
+    <div class="actions">
+      <a class="talk" data-magnetic href="#contact">Let’s talk <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 13.5 13.5 2.5M3 2.5h10.5V13" /></svg></a>
+      <button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </header>
+  <main>
+    <section id="intro" data-stop="0">
+      <div class="fallback" aria-hidden="true"></div>
+      <div class="intro-copy">
+        <p class="eyebrow"><i></i> Portfolio <span>/</span> 2026</p>
+        <h1>{{name}}<span aria-hidden="true">.</span></h1>
+        <p class="role">{{role}}</p>
+        <p class="school">CSE at {{school}}</p>
+        <div class="intro-actions">
+          <button id="tour"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M3 1L15 8 3 15Z"/></svg>Play 3D tour</button>
+          <a class="work" href="#aum-sync" data-magnetic>View projects <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 10H17M11 4L17 10L11 16"/></svg></a>
+        </div>
+      </div>
+    </section>
+    {{locations}}
+  </main>
+  <button id="inspect" hidden aria-pressed="false" aria-label="Inspect 3D model" aria-describedby="inspect-help">
+    <span id="inspect-help">Drag to rotate · Tap to open</span>
+  </button>
+  <div class="rail" aria-hidden="true"><span>01</span><div><i></i></div><span>08</span></div>
+  <footer>
+    <button id="pause-tour" hidden>Pause tour</button>
+    <a class="explore" href="#about"><span><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3V17M4 11L10 17L16 11"/></svg></span><b>Scroll to explore</b></a>
+    <div class="caption" aria-hidden="true"><span>Fig. 01</span> <i></i> <b>Optical core</b></div>
+    <button id="sound" aria-pressed="false"><span class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="sound-text">Music off</span></button>
+  </footer>
+  <div id="cursor" aria-hidden="true"></div>
+  <noscript><style>
+    #sound,#menu,.rail,footer{display:none}
+    header{position:absolute}
+    @media(max-width:760px){
+      #nav{display:flex;position:absolute;inset:60px 0 auto;transform:none;justify-content:center;gap:5vw}
+      #nav a{font-size:14px;letter-spacing:normal}
+      .fallback::after{top:calc(30svh + 26px);width:min(80vw,39svh)}
+      #intro{padding-top:calc(36svh + min(39vw,20svh) + 18px)}
+    }
+  </style></noscript>
+</body>
+</html>

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.team/
+.verification/
+.vite/
+*.log
+.env*
